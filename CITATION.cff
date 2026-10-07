@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+title: "awesome-german/phrases"
+message: "If you use or reference this list, please cite it using the metadata from this file."
+type: dataset
+authors:
+  - name: "Aesthetic Vulpes"
+    alias: didvc
+    website: "https://github.com/didvc"
+repository-code: "https://github.com/awesome-german/phrases"
+url: "https://github.com/awesome-german/phrases"
+license: CC-BY-4.0
+abstract: "Common German phrases and expressions for everyday conversation."
+keywords:
+  - awesome-list
+  - german
+  - language-learning
+  - phrases

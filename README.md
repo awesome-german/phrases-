@@ -361,6 +361,12 @@ This repository is a comprehensive guide to help you learn and master everyday G
 - "Living Language German" - Complete course with books and audio
 - "Schaum's Outline of German Grammar" - Grammar exercises and explanations
 
+## Disclaimer
+
+This independent, curated list points to third-party resources. None of the projects, publishers, platforms or organizations it links to have affiliated with, sponsored or endorsed it, and all names and trademarks belong to their owners.
+
+Other people run the linked sites, so their content, availability, prices and terms can change at any time. A listing here doesn't guarantee a resource's accuracy, safety or quality, so check each resource's own terms before you use it or pay for anything. Corrections and removal requests are welcome as issues.
+
 ## Contributing
 
 Contributions are welcome! If you know additional German phrases, idioms, or resources that would be valuable to include, please feel free to submit a pull request.
@@ -375,3 +381,23 @@ Please ensure your contributions:
 
 - [awesome-german](https://github.com/topics/awesome-german) - Other awesome German resources
 - [awesome-language-learning](https://github.com/topics/awesome-language-learning) - General language learning resources
+
+## License
+
+The text of this list is licensed under [CC BY 4.0](LICENSE). Linked resources are covered by their own licenses and terms.
+
+Copyright © 2025-2026 Aesthetic Vulpes ([github.com/didvc](https://github.com/didvc)). If you reuse or cite this list, credit Aesthetic Vulpes and link to this repository. Citation metadata is in [CITATION.cff](CITATION.cff).
+
+<!-- BEGIN gh-mutual-linking -->
+
+---
+
+### Related projects
+
+- [speaking](https://github.com/awesome-german/speaking): Resources and methods to improve spoken German, pronunciation, and real-life conversation skills.
+- [vocabulary](https://github.com/awesome-german/vocabulary): Curated resources and tools to expand German vocabulary by topic, frequency, and context.
+- [pragmatics](https://github.com/awesome-german/pragmatics): Resources for German pragmatics, covering contextual language use, politeness strategies, and discourse analysis.
+- [business](https://github.com/awesome-german/business): Resources and guides for mastering professional communication in German-speaking workplaces.
+- [movies](https://github.com/awesome-german/movies): Top German films and TV series for immersive learning through culture, dialogue, and subtitles.
+
+<!-- END gh-mutual-linking -->
